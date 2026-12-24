@@ -1,4 +1,4 @@
-# Generative AI Internship, Level 2 Explorer (CareerByteCode)
+# Generative AI & LLM Apps Internship, Level 2 Explorer (CareerByteCode)
 
 This is YOUR internship repo (made from the CareerByteCode starter). Do one folder a day: day-01 to day-15, and project/ in week 3.
 Paste each folder link in your ByteClass classroom (Internship section). The answer and the working script open there right after you send.
